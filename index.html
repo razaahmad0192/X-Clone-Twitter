@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="src/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <title>Twitter</title>
+</head>
+
+<body class="bg-black text-white">
+    <main>
+        <section class="container relative mx-auto flex items-start">
+
+
+            <div class="items-start w-[15%]  lg:w-1/4 left  flex flex-col gap-6  ">
+
+                <div class="sidebar flex flex-col ">
+                    <ul class="flex flex-col  text-xl space-y-8  p-5 ">
+                        <li class="logo invert">
+                            <img src="img/logo.svg" class="w-8" alt="logo">
+
+                        </li>
+                        <li class=" flex justify-start items-center text-2xl font-medium gap-3 ">
+                            <span class="material-symbols-outlined">home</span>
+                            <span class="hidden lg:inline text-xl font-medium">
+
+                                Home
+                            </span>
+                        </li>
+                        <li class=" flex justify-start items-center text-2xl font-medium gap-3 ">
+                            <span class="material-symbols-outlined">search</span>
+                            <span class="hidden lg:inline text-xl font-medium">
+
+                                Explore
+                            </span>
+                        </li>
+                        <li class=" flex justify-start items-center text-2xl font-medium gap-3 ">
+                            <span class="material-symbols-outlined">notifications</span>
+                            <span class="hidden lg:inline text-xl font-medium">
+
+                                Notifications
+                            </span>
+                        </li>
+                        <li class=" flex justify-start items-center text-2xl font-medium gap-3 ">
+                            <span class="material-symbols-outlined">mail</span>
+                            <span class="hidden lg:inline text-xl font-medium">
+
+                                Messages
+                            </span>
+                        </li>
+                        <li class=" flex justify-start items-center text-2xl font-medium gap-3 ">
+                            <img class="invert w-8" src="img/grok.svg" alt="grok">
+                            <span class="hidden lg:inline text-xl font-medium">
+
+                                Grok
+                            </span>
+                        </li>
+                        <li class=" flex justify-start items-center text-2xl font-medium gap-3 ">
+                            <span class="material-symbols-outlined">bookmark</span>
+                            <span class="hidden lg:inline text-xl font-medium">
+
+                                Bookmarks
+                            </span>
+                        </li>
+
+                        <li class=" flex justify-start items-center text-2xl font-medium gap-3 ">
+                            <span class="material-symbols-outlined">group</span>
+                            <span class="hidden lg:inline text-xl font-medium">
+
+                                Communities
+                            </span>
+                        </li>
+                        <li class=" flex justify-start items-center text-2xl font-medium gap-3 ">
+                            <img src="/img/logo.svg" class="invert w-8  " alt="">
+                            <span class="hidden lg:inline text-xl font-medium">
+                                Premium
+                            </span>
+                        </li>
+                        <li class=" flex justify-start items-center text-2xl font-medium gap-3 ">
+                            <span class="material-symbols-outlined">flash_on</span>
+                            <span class="hidden lg:inline text-xl font-medium">
+
+                                Verified Orgs
+                            </span>
+                        </li>
+                        <li class=" flex justify-start items-center text-2xl font-medium gap-3 ">
+                            <span class="material-symbols-outlined">person</span>
+                            <span class="hidden lg:inline text-xl font-medium">
+
+                                Profile
+                            </span>
+                        </li>
+                        <li class=" flex justify-start items-center text-2xl font-medium gap-3 ">
+                            <span class="material-symbols-outlined">pending</span>
+                            <span class="hidden lg:inline text-xl font-medium">
+
+                                More
+                            </span>
+                        </li>
+                        <li>
+                            <button class="hidden lg:block bg-white text-black font-bold w-55 p-3 rounded-full  ">Post</button>
+                        </li>
+                    </ul>
+                    <div class="user hidden lg:flex justify-center items-center gap-1    w-70       ">
+                        <div>
+                            <img class="rounded-full" src="img/dp.jpg" alt="">
+                        </div>
+                        <div>
+                            <h2 class="font-bold">Ahmed Raza | Web...</h2>
+                            <span class="text-gray-400">@ahmedsial999</span>
+                        </div>
+                        <span class="material-symbols-outlined">more_horiz</span>
+                    </div>
+                </div>
+
+            </div>
+            <div class="center flex-1  lg:w-[55%]  border  min-h-screen border-gray-600 ">
+                <div class="nav border-b sticky top-0 bg-black border-gray-600 ">
+                    <ul class="flex justify-start items-center text-lg   ">
+                        <li class="p-4  font-extrabold cursor-pointer hover:bg-gray-900">For you
+                            <div class="bg-blue-500 w-16.5 relative top-[15px]   h-1  rounded-lg"></div>
+
+                        </li>
+                        <li class="p-4 text-gray-400 cursor-pointer hover:bg-gray-900">Following</li>
+                        <li class="p-4 text-gray-400 cursor-pointer hover:bg-gray-900">Hackers</li>
+                    </ul>
+                </div>
+                <div class="newpost border-b  border-gray-600 flex flex-col  justify-center w-full ">
+
+                    <div class="flex items-center w-full">
+
+                        <img src="img/dp.jpg" alt="dp" class="w-12 h-12 rounded-full m-3 ">
+                        <input type="text" placeholder="What's happening?"
+                            class="w-full bg-black outline-none text-2xl ">
+
+                    </div>
+                    <div class="icon-box flex items-center ml-18    justify-between mr-5 mb-3 ">
+                        <div class="icons flex gap-3 ">
+
+                            <span class="material-symbols-outlined text-blue-400 ">image</span>
+                            <span class="material-symbols-outlined text-blue-400 ">gif</span>
+                            <span class="material-symbols-outlined text-blue-400 ">poll</span>
+                            <span class="material-symbols-outlined text-blue-400 ">emoji_emotions</span>
+                            <span class="material-symbols-outlined text-blue-400 ">schedule</span>
+                            <span class="material-symbols-outlined text-blue-400 "> calendar_clock </span>
+                            <span class="material-symbols-outlined text-blue-400"> location_on </span>
+                        </div>
+                        <button class="bg-white text-black font-bold w-20 p-1.5 rounded-full float-right">
+                            Post
+                        </button>
+                    </div>
+                </div>
+                <div class="text-blue-400 p-4 text-center text-lg cursor-pointer">Show 140 posts</div>
+
+
+
+                <div class="posts ">
+                    <div class="post flex items-start justify-start  w-full   border-y  border-gray-600 ">
+                        <img src="img/dp.jpg" alt="dp" class="rounded-full w-12  m-3 ">
+                        <div class="mt-3 w-[80%]    ">
+                            <div class="name">
+                                <h2 class="font-bold inline">
+                                    Ahmed Raza
+                                </h2>
+                                <span class="text-gray-400">@ahmedsial999 . Sep 18</span>
+                            </div>
+                            <p class=" w-[86%] ">
+                                Yay we just got an other 600$💰💲 bounty on our #bugbounty #30dayschallenge
+
+                                The total for today is : 1100$
+
+                                More to come...
+                                Thank you 🙏
+
+                            <div class="flex  pr-0 my-5  w-[70%]">
+                                <img class="w-1/2 "
+                                    src="https://pbs.twimg.com/media/G1InpZcXQAAEEdo?format=jpg&name=small" alt="">
+                                <img class="w-1/2"
+                                    src="https://pbs.twimg.com/media/G1InpZWWYAIQKUN?format=jpg&name=360x360" alt="">
+                            </div>
+
+                            </p>
+
+                            <ul class="shareSection flex gap-1  justify-between  items-center my-3 mr-0">
+                                <li class="text-gray-400 flex items-center justify-center gap-2"><span
+                                        class="material-symbols-outlined text-gray-400"> chat_bubble </span>465</li>
+                                <li class="text-gray-400 flex items-center justify-center gap-2"><span
+                                        class="material-symbols-outlined text-gray-400">cycle </span>122</li>
+                                <li class="text-gray-400 flex items-center justify-center gap-2"><span
+                                        class="material-symbols-outlined text-gray-400">favorite </span>2K</li>
+                                <li class="text-gray-400 flex items-center justify-center gap-2"> <span
+                                        class="material-symbols-outlined text-gray-400">equalizer </span>38.2K</li>
+                                <li class="flex items-center justify-center gap-2">
+                                    <div class="flex items-center justify-center gap-2 "></div>
+                                    <span class="material-symbols-outlined text-gray-400">bookmark </span>
+
+                                    <span class="material-symbols-outlined text-gray-400">upload </span>
+                        </div>
+                        </li>
+                        </ul>
+                    </div>
+                    <div class="post flex items-start  w-full   border-b   border-gray-600">
+                        <img src="https://pbs.twimg.com/profile_images/1681287171808845825/2JaJ2nTp_400x400.jpg"
+                            alt="dp" class="rounded-full w-12   m-3 ">
+                        <div class="mt-3 ">
+                            <div class="name">
+                                <h2 class="font-bold inline">
+                                    Iran Observer
+                                </h2>
+                                <span class="text-gray-400">@IranObserver0 . Sep 19</span>
+                            </div>
+                            <p class="w-[86%]   ">
+                                ⚡️BREAKING
+
+                                Pakistan will make Nuclear Weapons available to Saudi Arabia under a newly signed
+                                defense agreement
+
+                            <div class="flex  pr-10 my-5 w-[70%] ">
+                                <img class="w-1/1 rounded-xl  "
+                                    src="https://pbs.twimg.com/media/G1M2kzfXIAAnUlJ?format=jpg&name=small" alt="">
+
+                            </div>
+
+                            </p>
+
+                            <ul class="shareSection flex gap-1  justify-between  items-center my-3 mr-0">
+                                <li class="text-gray-400 flex items-center justify-center gap-2"><span
+                                        class="material-symbols-outlined text-gray-400"> chat_bubble </span>465</li>
+                                <li class="text-gray-400 flex items-center justify-center gap-2"><span
+                                        class="material-symbols-outlined text-gray-400">cycle </span>122</li>
+                                <li class="text-gray-400 flex items-center justify-center gap-2"><span
+                                        class="material-symbols-outlined text-gray-400">favorite </span>2K</li>
+                                <li class="text-gray-400 flex items-center justify-center gap-2"> <span
+                                        class="material-symbols-outlined text-gray-400">equalizer </span>38.2K</li>
+                                <li class="flex items-center justify-center gap-2">
+                                    <div class="flex items-center justify-center gap-2 "></div>
+                                    <span class="material-symbols-outlined text-gray-400">bookmark </span>
+
+                                    <span class="material-symbols-outlined text-gray-400">upload </span>
+                        </div>
+                        </li>
+                        </ul>
+                    </div>
+                    <div class="post flex items-start w-[70%]   border-b border-gray-600 ">
+                        <img src="https://pbs.twimg.com/profile_images/1888240073654636544/srTJxE61_400x400.jpg"
+                            alt="dp" class="rounded-full w-12 m-3 ">
+                        <div class="mt-3 ">
+                            <div class="name">
+                                <h2 class="font-bold inline">
+                                    Uday
+                                </h2>
+                                <span class="text-gray-400">@CoderUday . 19h</span>
+                            </div>
+                            <p class=" w-[86%]  ">
+                                So USA indirectly banned H1B visas
+                                <br><br>
+                                As a Telugu guy, I know many students who took 40-50 lakhs loan & went to US for studies
+                                <br><br>
+                                Only option left for them is to come back to India with 50 lakhs loan
+                                <br><br>
+                                In 1 day, many lives changed from PROUD NRIs to POOR INDIANS with 50 lakhs loan
+
+                                <br>
+
+                            </p>
+
+                            <ul class="shareSection flex gap-1  justify-between  items-center my-3 mr-0">
+                                <li class="text-gray-400 flex items-center justify-center gap-2"><span
+                                        class="material-symbols-outlined text-gray-400"> chat_bubble </span>765</li>
+                                <li class="text-gray-400 flex items-center justify-center gap-2"><span
+                                        class="material-symbols-outlined text-gray-400">cycle </span>1.2K</li>
+                                <li class="text-gray-400 flex items-center justify-center gap-2"><span
+                                        class="material-symbols-outlined text-gray-400">favorite </span>2K</li>
+                                <li class="text-gray-400 flex items-center justify-center gap-2"> <span
+                                        class="material-symbols-outlined text-gray-400">equalizer </span>38.2K</li>
+                                <li class="flex items-center justify-center gap-2">
+                                    <div class="flex items-center justify-center gap-2 "></div>
+                                    <span class="material-symbols-outlined text-gray-400">bookmark </span>
+
+                                    <span class="material-symbols-outlined text-gray-400">upload </span>
+                        </div>
+                        </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+
+            <div
+                class="right hidden lg:flex w-[25%] border-r border-b border-t  border-gray-600  flex-col gap-4 min-h-screen    ">
+                <div
+                    class="searchBox sticky top-0  bg-black z-10 w-9/10 mx-auto border border-gray-600  flex py-3 px-3 rounded-full mt-3 ">
+                    <span class="material-symbols-outlined text-gray-400">search</span>
+                    <input type="search" placeholder="Search" class="px-3 w-full">
+                </div>
+                <div
+                    class="premium border border-gray-600 w-9/10 mx-auto px-3.5 py-2 flex flex-col gap-2.5 rounded-2xl ">
+                    <h1 class="font-extrabold text-xl  ">Subscribe to Premium</h1>
+                    <p>
+                        Subscribe to unlock new features and if eligible, recive a share of revenue.
+                    </p>
+                    <button class="bg-white text-black font-bold w-25    p-1.5 rounded-full  ">Subscribe</button>
+                </div>
+                <div
+                    class="news border border-gray-600  w-9/10 mx-auto px-3.5 py-2 flex flex-col gap-5.5 rounded-2xl pb-4 ">
+                    <h1 class="font-extrabold text-xl  ">Today's News</h1>
+                    <div class="flex flex-col gap-2">
+                        <h2 class="font-bold text-sm ">
+                            Pakistan Pledges Nuclear Protection in Saudi Defencse Pact
+                        </h2>
+                        <p class="text-xs text-gray-400  ">18 hours ago . News . 12.5K posts</p>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <h2 class="font-bold text-sm ">
+                            Fuve IHC Judges Petition Supreme Court Against Chief Justice Dogar's Overreach
+                        </h2>
+                        <p class="text-xs text-gray-400  ">18 hours ago . News . 6,153 posts</p>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <h2 class="font-bold text-sm ">
+                            Haaland Nets Record 50th UCL Goal in Man City's 2-0 Win Over Napoli
+                        </h2>
+                        <p class="text-xs text-gray-400  ">1 day ago . Sports . 82.5K</p>
+                    </div>
+                </div>
+                <div
+                    class="news border border-gray-600 w-9/10 mx-auto px-3.5 py-2 flex flex-col gap-3  rounded-2xl pb-4 ">
+                    <h1 class="font-extrabold text-xl  ">What's Happening</h1>
+                    <div class="flex gap-2 ">
+                        <img src="img/live.jpg" alt="live" class="w-22   h-21 rounded-xl ">
+                        <div>
+                            <h2 class="font-bold text-sm mt-1  ">
+                                The Axios Show
+                            </h2>
+                            <p class="text-xs text-gray-400  ">LIVE</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col  ">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Politics . Trending</span>
+                            <span class="material-symbols-outlined text-gray-400">more_horiz</span>
+                        </div>
+                        <h2 class="font-bold ">#JollyLLB3</h2>
+                        <span class="text-xs text-gray-400">38.5K posts</span>
+                    </div>
+                    <div class="flex flex-col  ">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Politics . Trending</span>
+                            <span class="material-symbols-outlined text-gray-400">more_horiz</span>
+                        </div>
+                        <h2 class="font-bold ">#JollyLLB3</h2>
+                        <span class="text-xs text-gray-400">38.5K posts</span>
+                    </div>
+                    <div class="flex flex-col  ">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Politics . Trending</span>
+                            <span class="material-symbols-outlined text-gray-400">more_horiz</span>
+                        </div>
+                        <h2 class="font-bold ">#JollyLLB3</h2>
+                        <span class="text-xs text-gray-400">38.5K posts</span>
+                    </div>
+                    <div class="flex flex-col  ">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Politics . Trending</span>
+                            <span class="material-symbols-outlined text-gray-400">more_horiz</span>
+                        </div>
+                        <h2 class="font-bold ">#JollyLLB3</h2>
+                        <span class="text-xs text-gray-400">38.5K posts</span>
+                    </div>
+                    <span class="text-blue-400">Show more</span>
+
+                </div>
+                <div
+                    class="Suggestions border border-gray-600 w-9/10 mx-auto px-3.5 py-2 flex flex-col gap-6   rounded-2xl pb-4 ">
+                    <h1 class="font-extrabold text-xl  ">Who to follow</h1>
+                    <div class="users flex flex-col gap-3">
+
+
+                        <div class="  flex justify-between items-center ">
+                            <img class="rounded-full w-11   "
+                                src="https://pbs.twimg.com/profile_images/1255113654049128448/J5Yt92WW_400x400.png"
+                                alt="sugg">
+                            <div class="pr-13     ">
+                                <h3 class="font-bold">MySQL</h3>
+                                <span class="text-gray-400 text-sm ">@MySQL</span>
+                            </div>
+                            <button class="bg-white text-black font-bold w-20        p-1.5 rounded-full">Follow</button>
+                        </div>
+                        <div class="  flex justify-between items-center ">
+                            <img class="rounded-full w-11   "
+                                src="https://pbs.twimg.com/profile_images/1939591528982183937/KvAaXDYA_400x400.jpg"
+                                alt="sugg">
+                            <div class="pr-13     ">
+                                <h3 class="font-bold">GNOME</h3>
+                                <span class="text-gray-400 text-sm ">@gnome</span>
+                            </div>
+                            <button class="bg-white text-black font-bold w-20        p-1.5 rounded-full">Follow</button>
+                        </div>
+                        <div class="  flex justify-between items-center ">
+                            <img class="rounded-full w-11   "
+                                src="https://pbs.twimg.com/profile_images/1861582276431355905/tJNaEWYk_400x400.jpg"
+                                alt="sugg">
+                            <div class="pr-13     ">
+                                <h3 class="font-bold">Rancher</h3>
+                                <span class="text-gray-400 text-sm ">@ranchs</span>
+                            </div>
+                            <button class="bg-white text-black font-bold w-20        p-1.5 rounded-full">Follow</button>
+                        </div>
+                    </div>
+                    <span class="text-blue-400">Show more</span>
+                </div>
+                <div class="others  w-9/10 mx-auto px-3.5 py-0   rounded-2xl pb-4 ">
+                    <span class=" text-xs text-gray-400">Terms of Service</span>
+                    <span class="text-gray-400 mx-0.5  ">|</span>
+                    <span class=" text-xs text-gray-400">Privacy Policy</span>
+                    <span class="text-gray-400 mx-0.5  ">|</span>
+                    <span class=" text-xs text-gray-400">Cookie Policy</span>
+                    <span class="text-gray-400 mx-0.5  ">|</span>
+                    <span class=" text-xs text-gray-400">Accessibility</span>
+                    <span class="text-gray-400 mx-0.5  ">|</span>
+                    <span class=" text-xs text-gray-400">Ads info</span>
+                    <span class="text-gray-400 mx-0.5  ">|</span>
+                    <span class=" text-xs text-gray-400">More...</span>
+                    <span class="text-gray-400 mx-0.5  ">|</span>
+                    <span class=" text-xs text-gray-400">©2025 X Corp.</span>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+
+
+</body>
+
+</html>
