@@ -167,7 +167,7 @@ If you encounter any issues or have questions:
 
 ## 🔗 Links
 
-- [Live Demo](https://razaahmad0192.github.io/x-clone-twitter)
+- [Live Demo](https://clone-twitter-x.netlify.app/)
 - [GitHub Repository](https://github.com/razaahmad0192/x-clone-twitter)
 - [Issues](https://github.com/razaahmad0192/x-clone-twitter/issues)
 - [Pull Requests](https://github.com/razaahmad0192/x-clone-twitter/pulls)
