@@ -1,0 +1,2 @@
+# X-Clone-Twitter
+Project Overview This is a responsive Twitter/X social media clone built with modern web technologies. It replicates the core visual design and user interface of Twitter's web application, featuring a dark theme and mobile-first responsive design.Technology Stack  HTML5 - Semantic markup with proper accessibility Tailwind CSS - Utility-first CSS framework via CDN - Interactive functionality Google Material Icons - Icon system CSS Grid & Flexbox - Modern layout techniques
